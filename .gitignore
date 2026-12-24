@@ -1,0 +1,25 @@
+# macOS / editor files
+.DS_Store
+.AppleDouble
+.idea/
+.vscode/
+*.swp
+*.log
+
+# Build output
+build/
+dist/
+*.app/
+*.dmg
+*.zip
+node_modules/
+coverage/
+
+# Private tracker records and exports
+goals.json
+GoalTrack-backup-*.json
+GoalTrack-all-goal-records-*.csv
+GoalTrack-daily-summary-*.csv
+*.csv
+.env
+.env.*

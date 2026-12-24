@@ -1,0 +1,12 @@
+{
+  "name": "goaltrack-local",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Offline goal tracker with dated goal history and a native macOS wrapper",
+  "scripts": {
+    "test": "node --test tests/*.test.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

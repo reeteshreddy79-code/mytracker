@@ -1,0 +1,28 @@
+name: GoalTrack checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  javascript:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+      - run: bash -n Install-GoalTrack.command
+
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check native Swift host
+        run: xcrun swiftc -typecheck main.swift
+      - name: Check installer script
+        run: bash -n Install-GoalTrack.command

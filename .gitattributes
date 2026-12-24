@@ -1,0 +1,7 @@
+* text=auto
+*.html text eol=lf
+*.swift text eol=lf
+*.command text eol=lf
+*.cjs text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
